@@ -1,25 +1,17 @@
 # Shared Projects
 
-Tổng hợp các công cụ, giao diện và dự án nhỏ do Lowji194 chia sẻ.
+A collection of small utilities, themes and experimental projects maintained or shared by Lowji194.
 
-| Dự án | Mô tả |
-|---|---|
-| [Npp-1-Dark](Npp-1-Dark/) | Giao diện Notepad++ |
-| [Oh-MyPosh-AIO_PowerShell_Setup](Oh-MyPosh-AIO_PowerShell_Setup/) | Cài đặt Oh My Posh và PowerShell |
-| [Projects](Projects/) | Công cụ và dự án khác |
-| [Python-Chat-Bot-MetaAI](Python-Chat-Bot-MetaAI/) | Chatbot Python |
-| [Tampermonkey](Tampermonkey/) | Userscript trình duyệt |
+[Tiếng Việt](README-VI.md)
 
-Hướng dẫn và giấy phép của từng dự án được giữ trong thư mục tương ứng (nếu có).
+| Project | Description |
+| --- | --- |
+| [Npp-1-Dark](Npp-1-Dark/) | Notepad++ theme |
+| [Oh-MyPosh-AIO_PowerShell_Setup](Oh-MyPosh-AIO_PowerShell_Setup/) | Oh My Posh and PowerShell setup |
+| [Projects](Projects/) | Miscellaneous tools and projects |
+| [Python-Chat-Bot-MetaAI](Python-Chat-Bot-MetaAI/) | Python chatbot |
+| [Tampermonkey](Tampermonkey/) | Browser userscripts |
 
-Tác giả: [Lowji194](https://github.com/lowji194)
+Review the documentation and applicable license in each subdirectory. Individual projects may have their own requirements and upstream attribution.
 
----
-
-## ☕ Buy me a coffee
-
-Nếu dự án này hữu ích với bạn, hãy mời mình một ly cà phê để ủng hộ việc duy trì và phát triển dự án. Cảm ơn bạn!
-
-<p align="center">
-  <a href="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-qr.svg"><img src="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-qr.svg" width="300" alt="Donate — scan the QR code"></a>
-</p>
+Maintained by [Lowji194](https://github.com/lowji194).
